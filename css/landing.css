@@ -353,6 +353,13 @@
   border-color: var(--primary-light);
 }
 
+.partner-card__logo {
+  max-width: 120px;
+  max-height: 60px;
+  object-fit: contain;
+  margin-bottom: var(--space-3);
+}
+
 .partner-card__name {
   font-size: var(--text-sm);
   font-weight: var(--font-semibold);

@@ -81,9 +81,8 @@ function populateProgramCards(programs) {
   if (!container) return;
 
   const programDescriptions = {
-    'Orange Corners Khartoum': 'Supporting young entrepreneurs in Khartoum through incubation, mentoring, and access to networks. A partnership with the Netherlands to foster innovation in Sudan.',
+    'Orange Corners': 'Flagship partnership with the Kingdom of the Netherlands, supporting young entrepreneurs across Khartoum and Sudan through structured incubation, mentoring, and access to networks and funding.',
     'SANAD Incubation Program': 'Empowering startups through structured incubation with mentorship, business development support, and connections to funding opportunities.',
-    'Orange Corners Sudan': 'Expanding the Orange Corners model across Sudan, providing incubation and acceleration support to early-stage entrepreneurs nationwide.',
     'Orange Corners Darfur': 'Bringing entrepreneurship support to Darfur, focusing on local economic development and youth empowerment in conflict-affected areas.',
     'OCIF Candidate (Post-Incubation Program)': 'Post-incubation investment facilitation for Orange Corners graduates, connecting startups with funding and growth opportunities.',
     'Orange Corners Alumni (Darfur & Khartoum)': 'Continued support network for Orange Corners graduates, providing ongoing mentorship and peer learning.',

@@ -393,7 +393,12 @@
 
 .chart-card__body {
   position: relative;
-  min-height: 300px;
+  height: 350px;
+}
+
+.chart-card__body canvas {
+  width: 100% !important;
+  height: 100% !important;
 }
 
 /* Loading spinner */

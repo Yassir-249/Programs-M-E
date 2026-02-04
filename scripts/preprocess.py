@@ -21,14 +21,23 @@ DATA_DIR = os.path.join(ROOT_DIR, "data")
 
 os.makedirs(DATA_DIR, exist_ok=True)
 
-# SDG to USD exchange rates by period
+# SDG to USD exchange rates by period (parallel/market rates)
+# Source: "Monetary Disintegration and Market Bifurcation" report (Feb 2026)
+# Using parallel market rates as startups transact in the real economy, not at official rates.
 EXCHANGE_RATES = [
-    {"period": "Jan-Jun 2022", "start": "2022-01", "end": "2022-06", "rate": 570, "source": "Central Bank / market avg"},
-    {"period": "Jul-Dec 2022", "start": "2022-07", "end": "2022-12", "rate": 575, "source": "Central Bank / market avg"},
-    {"period": "Jan-Mar 2023", "start": "2023-01", "end": "2023-03", "rate": 585, "source": "Central Bank / market avg"},
-    {"period": "Apr-Dec 2023", "start": "2023-04", "end": "2023-12", "rate": 600, "source": "Post-conflict stabilized official rate"},
-    {"period": "2024",         "start": "2024-01", "end": "2024-12", "rate": 598, "source": "Official rate (~stable)"},
-    {"period": "2025-2026",    "start": "2025-01", "end": "2026-12", "rate": 601, "source": "Official rate (~stable)"},
+    {"period": "Jan-Jun 2022",  "start": "2022-01", "end": "2022-06", "rate": 450,  "source": "Post-reform stabilization; CEIC data ~446-450 parallel"},
+    {"period": "Jul-Dec 2022",  "start": "2022-07", "end": "2022-12", "rate": 500,  "source": "Creeping devaluation post-Oct 2021 coup"},
+    {"period": "Jan-Mar 2023",  "start": "2023-01", "end": "2023-03", "rate": 550,  "source": "Pre-war gap widening; parallel ~550-580"},
+    {"period": "Apr-Jun 2023",  "start": "2023-04", "end": "2023-06", "rate": 750,  "source": "War shock; parallel jumped 580 to 700-800"},
+    {"period": "Jul-Sep 2023",  "start": "2023-07", "end": "2023-09", "rate": 850,  "source": "Parallel hit 880 in Sep 2023 (People's Daily)"},
+    {"period": "Oct-Dec 2023",  "start": "2023-10", "end": "2023-12", "rate": 1000, "source": "Breached 1,000 barrier by end of 2023"},
+    {"period": "Jan-Mar 2024",  "start": "2024-01", "end": "2024-03", "rate": 1200, "source": "Continued deterioration toward Apr 1,450"},
+    {"period": "Apr-Jun 2024",  "start": "2024-04", "end": "2024-06", "rate": 1450, "source": "Parallel ~1,450; WFP/ReliefWeb data"},
+    {"period": "Jul-Sep 2024",  "start": "2024-07", "end": "2024-09", "rate": 2100, "source": "Jul parallel surged to 2,100 (Dabanga Sudan)"},
+    {"period": "Oct-Dec 2024",  "start": "2024-10", "end": "2024-12", "rate": 2500, "source": "Dec parallel ~2,550; currency bifurcation"},
+    {"period": "Jan-Jun 2025",  "start": "2025-01", "end": "2025-06", "rate": 2650, "source": "Mar 2025 parallel ~2,679 (World Bank)"},
+    {"period": "Jul-Dec 2025",  "start": "2025-07", "end": "2025-12", "rate": 3100, "source": "Trending toward Jan 2026 collapse"},
+    {"period": "Jan-Feb 2026",  "start": "2026-01", "end": "2026-12", "rate": 3550, "source": "Jan 2026 parallel ~3,550-3,600; banks at 3,627"},
 ]
 
 def get_exchange_rate(month_str):
@@ -135,7 +144,9 @@ def safe_float(val):
         return 0.0
 
 def normalize_program(name):
-    """Normalize program names."""
+    """Normalize program names.
+    OC Khartoum and OC Sudan are the same program (data entry inconsistency).
+    """
     if not name:
         return None
     name = name.strip()
@@ -143,8 +154,10 @@ def normalize_program(name):
         "SME Catelyzer": "SME Catalyser",
         "SME Catalyzer": "SME Catalyser",
         "Orange Corners Darfur Incubation": "Orange Corners Darfur",
-        "Orange Corners Sudan Incubation": "Orange Corners Sudan",
-        "Orange Corners Khartoum Incubation": "Orange Corners Khartoum",
+        "Orange Corners Sudan Incubation": "Orange Corners",
+        "Orange Corners Khartoum Incubation": "Orange Corners",
+        "Orange Corners Khartoum": "Orange Corners",
+        "Orange Corners Sudan": "Orange Corners",
     }
     return mapping.get(name, name)
 
