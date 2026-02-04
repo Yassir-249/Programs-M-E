@@ -1,0 +1,252 @@
+{
+  "Orange Corners Khartoum": {
+    "name": "Orange Corners Khartoum",
+    "total_startups": 106,
+    "total_jobs": 433,
+    "male_employment": 245,
+    "female_employment": 291,
+    "total_revenue_usd": 2574723.62,
+    "total_expenses_usd": 1862971.3,
+    "avg_revenue_usd": 24289.85,
+    "avg_jobs": 4.08,
+    "total_followers": 3285210,
+    "records": 607,
+    "batches": [
+      "Batch 5",
+      "Batch 6",
+      "Batch 7"
+    ],
+    "date_range": {
+      "start": "2022-01-01",
+      "end": "2025-07-01"
+    },
+    "partnership_rate": 49.8,
+    "digital_presence": {
+      "website": 38,
+      "instagram": 175,
+      "linkedin": 128,
+      "facebook": 439
+    }
+  },
+  "SANAD Incubation Program": {
+    "name": "SANAD Incubation Program",
+    "total_startups": 42,
+    "total_jobs": 183,
+    "male_employment": 56,
+    "female_employment": 176,
+    "total_revenue_usd": 81503.07,
+    "total_expenses_usd": 44417.66,
+    "avg_revenue_usd": 1940.55,
+    "avg_jobs": 4.36,
+    "total_followers": 579729,
+    "records": 155,
+    "batches": [
+      "Batch 1"
+    ],
+    "date_range": {
+      "start": "2022-04-01",
+      "end": "2023-01-01"
+    },
+    "partnership_rate": 74.8,
+    "digital_presence": {
+      "website": 3,
+      "instagram": 116,
+      "linkedin": 2,
+      "facebook": 127
+    }
+  },
+  "Orange Corners Darfur": {
+    "name": "Orange Corners Darfur",
+    "total_startups": 9,
+    "total_jobs": 5,
+    "male_employment": 6,
+    "female_employment": 1,
+    "total_revenue_usd": 5250.49,
+    "total_expenses_usd": 3350.52,
+    "avg_revenue_usd": 583.39,
+    "avg_jobs": 0.56,
+    "total_followers": 19481,
+    "records": 30,
+    "batches": [
+      "Batch 1",
+      "Batch 2",
+      "Batch 6",
+      "Batch 8"
+    ],
+    "date_range": {
+      "start": "2023-01-01",
+      "end": "2025-09-01"
+    },
+    "partnership_rate": 13.3,
+    "digital_presence": {
+      "website": 6,
+      "instagram": 6,
+      "linkedin": 8,
+      "facebook": 20
+    }
+  },
+  "Orange Corners Alumni (Darfur & Khartoum)": {
+    "name": "Orange Corners Alumni (Darfur & Khartoum)",
+    "total_startups": 6,
+    "total_jobs": 8,
+    "male_employment": 4,
+    "female_employment": 4,
+    "total_revenue_usd": 583.93,
+    "total_expenses_usd": 1923.03,
+    "avg_revenue_usd": 97.32,
+    "avg_jobs": 1.33,
+    "total_followers": 16391,
+    "records": 9,
+    "batches": [
+      "Batch 5",
+      "Batch 6"
+    ],
+    "date_range": {
+      "start": "2023-06-01",
+      "end": "2025-04-01"
+    },
+    "partnership_rate": 33.3,
+    "digital_presence": {
+      "website": 1,
+      "instagram": 5,
+      "linkedin": 6,
+      "facebook": 9
+    }
+  },
+  "OCIF Candidate (Post OC Program)": {
+    "name": "OCIF Candidate (Post OC Program)",
+    "total_startups": 2,
+    "total_jobs": 2,
+    "male_employment": 1,
+    "female_employment": 0,
+    "total_revenue_usd": 1.31,
+    "total_expenses_usd": 0.14,
+    "avg_revenue_usd": 0.66,
+    "avg_jobs": 1.0,
+    "total_followers": 324441,
+    "records": 9,
+    "batches": [
+      "Batch 6"
+    ],
+    "date_range": {
+      "start": "2024-01-01",
+      "end": "2024-08-01"
+    },
+    "partnership_rate": 11.1,
+    "digital_presence": {
+      "website": 0,
+      "instagram": 9,
+      "linkedin": 0,
+      "facebook": 9
+    }
+  },
+  "249Startups Alumni": {
+    "name": "249Startups Alumni",
+    "total_startups": 0,
+    "total_jobs": 0,
+    "male_employment": 0,
+    "female_employment": 0,
+    "total_revenue_usd": 2.51,
+    "total_expenses_usd": 1.59,
+    "avg_revenue_usd": 2.51,
+    "avg_jobs": 0.0,
+    "total_followers": 4000,
+    "records": 1,
+    "batches": [],
+    "date_range": {
+      "start": "2024-08-01",
+      "end": "2024-08-01"
+    },
+    "partnership_rate": 100.0,
+    "digital_presence": {
+      "website": 0,
+      "instagram": 1,
+      "linkedin": 0,
+      "facebook": 1
+    }
+  },
+  "Orange Corners Sudan": {
+    "name": "Orange Corners Sudan",
+    "total_startups": 57,
+    "total_jobs": 47,
+    "male_employment": 27,
+    "female_employment": 26,
+    "total_revenue_usd": 470309.2,
+    "total_expenses_usd": 306501.62,
+    "avg_revenue_usd": 8251.04,
+    "avg_jobs": 0.82,
+    "total_followers": 9366793,
+    "records": 191,
+    "batches": [
+      "Batch 7",
+      "Batch 8"
+    ],
+    "date_range": {
+      "start": "2024-12-01",
+      "end": "2026-02-01"
+    },
+    "partnership_rate": 27.7,
+    "digital_presence": {
+      "website": 4,
+      "instagram": 17,
+      "linkedin": 14,
+      "facebook": 99
+    }
+  },
+  "SANAD Khartoum": {
+    "name": "SANAD Khartoum",
+    "total_startups": 0,
+    "total_jobs": 2,
+    "male_employment": 1,
+    "female_employment": 1,
+    "total_revenue_usd": 0.58,
+    "total_expenses_usd": 0.18,
+    "avg_revenue_usd": 0.58,
+    "avg_jobs": 2.0,
+    "total_followers": 0,
+    "records": 1,
+    "batches": [
+      "Batch 1"
+    ],
+    "date_range": {
+      "start": "2025-03-01",
+      "end": "2025-03-01"
+    },
+    "partnership_rate": 0.0,
+    "digital_presence": {
+      "website": 0,
+      "instagram": 0,
+      "linkedin": 0,
+      "facebook": 0
+    }
+  },
+  "OCIF Candidate (Post-Incubation Program)": {
+    "name": "OCIF Candidate (Post-Incubation Program)",
+    "total_startups": 6,
+    "total_jobs": 11,
+    "male_employment": 10,
+    "female_employment": 1,
+    "total_revenue_usd": 10284.52,
+    "total_expenses_usd": 20912.15,
+    "avg_revenue_usd": 1714.09,
+    "avg_jobs": 1.83,
+    "total_followers": 12703,
+    "records": 7,
+    "batches": [
+      "Batch 6",
+      "Batch 7",
+      "Batch 8"
+    ],
+    "date_range": {
+      "start": "2025-07-01",
+      "end": "2025-12-01"
+    },
+    "partnership_rate": 57.1,
+    "digital_presence": {
+      "website": 1,
+      "instagram": 1,
+      "linkedin": 2,
+      "facebook": 5
+    }
+  }
+}

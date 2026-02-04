@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - 249Startups M&E</title>
+  <meta name="description" content="Interactive data dashboard for 249Startups programs monitoring and evaluation.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#x1F4CA;</text></svg>">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__brand">
+        <div class="nav__brand-icon">249</div>
+        <span>249Startups</span>
+      </a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="dashboard.html" class="nav__link nav__link--active">Dashboard</a>
+        <a href="about.html" class="nav__link">About</a>
+      </div>
+      <button class="nav__mobile-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Filter Bar -->
+  <div class="filter-bar">
+    <div class="filter-bar__inner">
+      <div class="filter-bar__group">
+        <label class="filter-bar__label">Program</label>
+        <div id="program-filter"></div>
+      </div>
+      <div class="filter-bar__group">
+        <label class="filter-bar__label">Batch</label>
+        <div id="batch-filter"></div>
+      </div>
+      <div class="filter-bar__group">
+        <label class="filter-bar__label">From</label>
+        <input type="month" id="date-from" class="filter-bar__input">
+      </div>
+      <div class="filter-bar__group">
+        <label class="filter-bar__label">To</label>
+        <input type="month" id="date-to" class="filter-bar__input">
+      </div>
+      <button id="filter-reset" class="filter-bar__reset">Reset Filters</button>
+      <span id="filter-active-count" class="filter-bar__active-count"></span>
+    </div>
+  </div>
+
+  <!-- Dashboard Content -->
+  <main class="dashboard container container--wide">
+
+    <!-- Summary Stats -->
+    <div id="dashboard-stats" class="kpi-grid" style="grid-template-columns: repeat(4, 1fr); margin-bottom: var(--space-8);">
+      <div class="kpi-card kpi-card--sm">
+        <div class="kpi-card__value"><div class="spinner"></div></div>
+        <div class="kpi-card__label">Loading...</div>
+      </div>
+    </div>
+
+    <!-- Section 1: Jobs & Employment -->
+    <section class="dash-section">
+      <div class="dash-section__header">
+        <div class="dash-section__icon card__icon--blue" style="background:#EFF6FF;color:#3B82F6;">&#x1F4BC;</div>
+        <h2 class="dash-section__title">Jobs & Employment</h2>
+      </div>
+
+      <div class="chart-grid chart-grid--2" style="margin-bottom: var(--space-6);">
+        <div class="chart-card">
+          <div class="chart-card__header">
+            <div>
+              <div class="chart-card__title">Jobs Created Over Time</div>
+              <div class="chart-card__subtitle">Stacked by program</div>
+            </div>
+          </div>
+          <div class="chart-card__body"><canvas id="chart-jobs-time"></canvas></div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-card__header">
+            <div>
+              <div class="chart-card__title">Gender Breakdown</div>
+              <div class="chart-card__subtitle">Male vs Female employment</div>
+            </div>
+          </div>
+          <div class="chart-card__body"><canvas id="chart-gender"></canvas></div>
+        </div>
+      </div>
+      <div class="chart-grid chart-grid--2">
+        <div class="chart-card">
+          <div class="chart-card__header">
+            <div>
+              <div class="chart-card__title">Employment by Age Range</div>
+              <div class="chart-card__subtitle">Distribution across age groups</div>
+            </div>
+          </div>
+          <div class="chart-card__body"><canvas id="chart-age"></canvas></div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-card__header">
+            <div>
+              <div class="chart-card__title">Jobs by Program</div>
+              <div class="chart-card__subtitle">Total jobs created per program</div>
+            </div>
+          </div>
+          <div class="chart-card__body"><canvas id="chart-jobs-program"></canvas></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Financial Performance -->
+    <section class="dash-section">
+      <div class="dash-section__header">
+        <div class="dash-section__icon card__icon--green" style="background:#ECFDF5;color:#10B981;">&#x1F4B0;</div>
+        <h2 class="dash-section__title">Financial Performance</h2>
+      </div>
+
+      <div class="chart-grid chart-grid--2" style="margin-bottom: var(--space-6);">
+        <div class="chart-card">
+          <div class="chart-card__header">
+            <div>
+              <div class="chart-card__title">Revenue Trend</div>
+              <div class="chart-card__subtitle">Monthly aggregate revenue (USD)</div>
+            </div>
+          </div>
+          <div class="chart-card__body"><canvas id="chart-revenue-trend"></canvas></div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-card__header">
+            <div>
+              <div class="chart-card__title">Revenue vs Expenses</div>
+              <div class="chart-card__subtitle">Monthly comparison</div>
+            </div>
+          </div>
+          <div class="chart-card__body"><canvas id="chart-rev-vs-exp"></canvas></div>
+        </div>
+      </div>
+      <div class="chart-grid chart-grid--2">
+        <div class="chart-card">
+          <div class="chart-card__header">
+            <div>
+              <div class="chart-card__title">Assets Growth</div>
+              <div class="chart-card__subtitle">Total asset value over time (USD)</div>
+            </div>
+          </div>
+          <div class="chart-card__body"><canvas id="chart-assets"></canvas></div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-card__header">
+            <div>
+              <div class="chart-card__title">Revenue by Program</div>
+              <div class="chart-card__subtitle">Total revenue per program</div>
+            </div>
+          </div>
+          <div class="chart-card__body"><canvas id="chart-revenue-program"></canvas></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Digital Presence -->
+    <section class="dash-section">
+      <div class="dash-section__header">
+        <div class="dash-section__icon card__icon--purple" style="background:#F5F3FF;color:#8B5CF6;">&#x1F4F1;</div>
+        <h2 class="dash-section__title">Digital Presence</h2>
+      </div>
+
+      <div class="chart-grid chart-grid--2" style="margin-bottom: var(--space-6);">
+        <div class="chart-card">
+          <div class="chart-card__header">
+            <div>
+              <div class="chart-card__title">Total Followers Over Time</div>
+              <div class="chart-card__subtitle">Aggregate social media followers</div>
+            </div>
+          </div>
+          <div class="chart-card__body"><canvas id="chart-followers-time"></canvas></div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-card__header">
+            <div>
+              <div class="chart-card__title">Platform Breakdown</div>
+              <div class="chart-card__subtitle">Followers by platform</div>
+            </div>
+          </div>
+          <div class="chart-card__body"><canvas id="chart-platform"></canvas></div>
+        </div>
+      </div>
+      <div class="chart-grid">
+        <div class="chart-card">
+          <div class="chart-card__header">
+            <div>
+              <div class="chart-card__title">Platform Adoption Rate</div>
+              <div class="chart-card__subtitle">% of startups with each platform, by month</div>
+            </div>
+          </div>
+          <div class="chart-card__body"><canvas id="chart-platform-adoption"></canvas></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Program Comparison -->
+    <section class="dash-section">
+      <div class="dash-section__header">
+        <div class="dash-section__icon card__icon--orange" style="background:#FFF7ED;color:#F97316;">&#x1F3AF;</div>
+        <h2 class="dash-section__title">Program Comparison</h2>
+      </div>
+
+      <div class="chart-grid chart-grid--2-1" style="margin-bottom: var(--space-6);">
+        <div id="program-table" class="chart-card">
+          <div class="chart-card__header">
+            <div>
+              <div class="chart-card__title">Program Summary Table</div>
+              <div class="chart-card__subtitle">Click column headers to sort</div>
+            </div>
+          </div>
+        </div>
+        <div class="chart-card">
+          <div class="chart-card__header">
+            <div>
+              <div class="chart-card__title">Program Radar</div>
+              <div class="chart-card__subtitle">Multi-metric comparison</div>
+            </div>
+          </div>
+          <div class="chart-card__body"><canvas id="chart-radar"></canvas></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Startup Drill-Down -->
+    <section class="dash-section">
+      <div class="dash-section__header">
+        <div class="dash-section__icon card__icon--blue" style="background:#EFF6FF;color:#3B82F6;">&#x1F50D;</div>
+        <h2 class="dash-section__title">Startup Drill-Down</h2>
+      </div>
+
+      <div class="drilldown">
+        <div class="drilldown__search">
+          <span class="drilldown__search-icon">&#x1F50D;</span>
+          <input type="text" id="startup-search" class="drilldown__search-input" placeholder="Search by startup ID (e.g., 249-kh-22-SN-13444)">
+          <div id="startup-suggestions" class="drilldown__suggestions"></div>
+        </div>
+        <div id="startup-profile">
+          <div class="empty-state">
+            <div class="empty-state__icon">&#x1F4CA;</div>
+            <div class="empty-state__text">Search for a startup to see detailed metrics</div>
+            <div class="empty-state__hint">Type a startup ID above to get started</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <span>&copy; 2024-2026 249Startups. Programs M&E Dashboard.</span>
+        <div>
+          <a href="index.html" class="footer__link" style="display:inline; margin-right: 16px;">Home</a>
+          <a href="about.html" class="footer__link" style="display:inline;">About & Methodology</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "total_startups": 192,
+  "total_jobs_created": 691,
+  "total_male_employment": 350,
+  "total_female_employment": 500,
+  "total_revenue_usd": 3142659.23,
+  "total_expenses_usd": 2240078.19,
+  "programs_active": 9,
+  "programs": [
+    "249Startups Alumni",
+    "OCIF Candidate (Post OC Program)",
+    "OCIF Candidate (Post-Incubation Program)",
+    "Orange Corners Alumni (Darfur & Khartoum)",
+    "Orange Corners Darfur",
+    "Orange Corners Khartoum",
+    "Orange Corners Sudan",
+    "SANAD Incubation Program",
+    "SANAD Khartoum"
+  ],
+  "social_media_reach": 10029177,
+  "date_range": {
+    "start": "2022-01-01",
+    "end": "2026-02-01"
+  },
+  "total_records": 1010
+}

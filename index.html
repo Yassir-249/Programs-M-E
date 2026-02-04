@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>249Startups - Programs M&E Dashboard</title>
+  <meta name="description" content="Monitoring & Evaluation dashboard for 249Startups programs supporting Sudan's entrepreneurial ecosystem.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#x1F34A;</text></svg>">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__brand">
+        <div class="nav__brand-icon">249</div>
+        <span>249Startups</span>
+      </a>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link nav__link--active">Home</a>
+        <a href="dashboard.html" class="nav__link">Dashboard</a>
+        <a href="about.html" class="nav__link">About</a>
+      </div>
+      <button class="nav__mobile-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero__bg">
+      <div class="hero__shapes">
+        <div class="hero__shape hero__shape--1"></div>
+        <div class="hero__shape hero__shape--2"></div>
+        <div class="hero__shape hero__shape--3"></div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="hero__content">
+        <div class="hero__badge">Programs M&E Dashboard</div>
+        <h1 class="hero__title">
+          Hacking Sudan's <span>Entrepreneurial Ecosystem</span>
+        </h1>
+        <p class="hero__subtitle">
+          Tracking the impact of 249Startups' programs across Sudan &mdash; from incubation to investment, empowering young entrepreneurs to build the future.
+        </p>
+        <div class="hero__actions">
+          <a href="dashboard.html" class="hero__btn-primary">
+            Explore Dashboard &rarr;
+          </a>
+          <a href="about.html" class="hero__btn-secondary">
+            Learn More
+          </a>
+        </div>
+        <div class="hero__stats">
+          <div>
+            <div class="hero__stat-value" id="hero-startups">190+</div>
+            <div class="hero__stat-label">Startups Supported</div>
+          </div>
+          <div>
+            <div class="hero__stat-value" id="hero-programs">9</div>
+            <div class="hero__stat-label">Active Programs</div>
+          </div>
+          <div>
+            <div class="hero__stat-value" id="hero-years">4+</div>
+            <div class="hero__stat-label">Years of Impact</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact KPIs -->
+  <section class="kpi-section">
+    <div class="container">
+      <h2 class="section-title">Impact at a Glance</h2>
+      <p class="section-subtitle">Real-time metrics from our monitoring & evaluation data across all programs.</p>
+      <div class="kpi-grid">
+        <div class="kpi-card" data-animate="fade-up">
+          <div class="kpi-card__icon card__icon--orange">&#x1F680;</div>
+          <div class="kpi-card__value" id="kpi-startups">0</div>
+          <div class="kpi-card__label">Startups Supported</div>
+        </div>
+        <div class="kpi-card" data-animate="fade-up">
+          <div class="kpi-card__icon card__icon--blue">&#x1F4BC;</div>
+          <div class="kpi-card__value" id="kpi-jobs">0</div>
+          <div class="kpi-card__label">Total Jobs Created</div>
+        </div>
+        <div class="kpi-card" data-animate="fade-up">
+          <div class="kpi-card__icon card__icon--purple">&#x1F469;&#x200D;&#x1F4BC;</div>
+          <div class="kpi-card__value" id="kpi-female">0</div>
+          <div class="kpi-card__label">Female Employment</div>
+        </div>
+        <div class="kpi-card" data-animate="fade-up">
+          <div class="kpi-card__icon card__icon--green">&#x1F4B0;</div>
+          <div class="kpi-card__value" id="kpi-revenue">$0</div>
+          <div class="kpi-card__label">Total Revenue (USD)</div>
+        </div>
+        <div class="kpi-card" data-animate="fade-up">
+          <div class="kpi-card__icon card__icon--orange">&#x1F3AF;</div>
+          <div class="kpi-card__value" id="kpi-programs">0</div>
+          <div class="kpi-card__label">Programs Active</div>
+        </div>
+        <div class="kpi-card" data-animate="fade-up">
+          <div class="kpi-card__icon card__icon--blue">&#x1F4F1;</div>
+          <div class="kpi-card__value" id="kpi-reach">0</div>
+          <div class="kpi-card__label">Social Media Reach</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs Overview -->
+  <section class="programs-section">
+    <div class="container">
+      <h2 class="section-title">Our Programs</h2>
+      <p class="section-subtitle">Comprehensive support programs designed to accelerate Sudan's startup ecosystem.</p>
+      <div class="programs-grid" id="programs-grid">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners Section -->
+  <section class="partners-section">
+    <div class="container">
+      <h2 class="section-title">Our Partners</h2>
+      <p class="section-subtitle">Collaborating with leading organizations to drive entrepreneurial growth in Sudan.</p>
+      <div class="partners-grid">
+        <div class="partner-card" data-animate="fade-up">
+          <div class="partner-card__name">Kingdom of the Netherlands</div>
+          <div class="partner-card__type">Government Partner</div>
+        </div>
+        <div class="partner-card" data-animate="fade-up">
+          <div class="partner-card__name">BMZ / KfW</div>
+          <div class="partner-card__type">Development Finance</div>
+        </div>
+        <div class="partner-card" data-animate="fade-up">
+          <div class="partner-card__name">European Union</div>
+          <div class="partner-card__type">Development Partner</div>
+        </div>
+        <div class="partner-card" data-animate="fade-up">
+          <div class="partner-card__name">Haggar Group</div>
+          <div class="partner-card__type">Private Sector</div>
+        </div>
+        <div class="partner-card" data-animate="fade-up">
+          <div class="partner-card__name">Elnefeidi Group</div>
+          <div class="partner-card__type">Private Sector</div>
+        </div>
+        <div class="partner-card" data-animate="fade-up">
+          <div class="partner-card__name">Bank of Khartoum</div>
+          <div class="partner-card__type">Financial Partner</div>
+        </div>
+        <div class="partner-card" data-animate="fade-up">
+          <div class="partner-card__name">United Capital Bank</div>
+          <div class="partner-card__type">Financial Partner</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">249Startups</div>
+          <p class="footer__desc">Hacking Sudan's entrepreneurial ecosystem. We support early-stage startups through incubation, mentorship, and access to funding.</p>
+        </div>
+        <div>
+          <div class="footer__title">Pages</div>
+          <a href="index.html" class="footer__link">Home</a>
+          <a href="dashboard.html" class="footer__link">Dashboard</a>
+          <a href="about.html" class="footer__link">About</a>
+        </div>
+        <div>
+          <div class="footer__title">Programs</div>
+          <a href="dashboard.html#programs=Orange%20Corners%20Khartoum" class="footer__link">Orange Corners</a>
+          <a href="dashboard.html#programs=SANAD%20Incubation%20Program" class="footer__link">SANAD</a>
+          <a href="dashboard.html" class="footer__link">All Programs</a>
+        </div>
+        <div>
+          <div class="footer__title">Connect</div>
+          <a href="https://www.249startups.com" class="footer__link" target="_blank" rel="noopener">Website</a>
+          <a href="https://www.linkedin.com/company/249startups" class="footer__link" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://twitter.com/249startups" class="footer__link" target="_blank" rel="noopener">Twitter</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2024-2026 249Startups. Programs M&E Dashboard.</span>
+        <div class="footer__social">
+          <a href="https://www.linkedin.com/company/249startups" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+          <a href="https://twitter.com/249startups" target="_blank" rel="noopener" aria-label="Twitter">X</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/utils.js"></script>
+  <script src="js/data-loader.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+</html>

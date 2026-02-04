@@ -1,0 +1,44 @@
+[
+  {
+    "period": "Jan-Jun 2022",
+    "start": "2022-01",
+    "end": "2022-06",
+    "rate": 570,
+    "source": "Central Bank / market avg"
+  },
+  {
+    "period": "Jul-Dec 2022",
+    "start": "2022-07",
+    "end": "2022-12",
+    "rate": 575,
+    "source": "Central Bank / market avg"
+  },
+  {
+    "period": "Jan-Mar 2023",
+    "start": "2023-01",
+    "end": "2023-03",
+    "rate": 585,
+    "source": "Central Bank / market avg"
+  },
+  {
+    "period": "Apr-Dec 2023",
+    "start": "2023-04",
+    "end": "2023-12",
+    "rate": 600,
+    "source": "Post-conflict stabilized official rate"
+  },
+  {
+    "period": "2024",
+    "start": "2024-01",
+    "end": "2024-12",
+    "rate": 598,
+    "source": "Official rate (~stable)"
+  },
+  {
+    "period": "2025-2026",
+    "start": "2025-01",
+    "end": "2026-12",
+    "rate": 601,
+    "source": "Official rate (~stable)"
+  }
+]

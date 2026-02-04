@@ -1,0 +1,1602 @@
+[
+  {
+    "month": "2022-01-01",
+    "jobs_created": 3,
+    "male_employment": 2,
+    "female_employment": 1,
+    "revenue_usd": 2350.87,
+    "expenses_usd": 337.98,
+    "assets_usd": 0,
+    "followers_count": 7869,
+    "products_sold": 55,
+    "num_startups": 2,
+    "website_followers": 0,
+    "instagram_followers": 360,
+    "facebook_followers": 7390,
+    "linkedin_followers": 119,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 3,
+        "revenue_usd": 2350.87,
+        "male_employment": 2,
+        "female_employment": 1,
+        "followers_count": 7869,
+        "num_startups": 2
+      }
+    }
+  },
+  {
+    "month": "2022-04-01",
+    "jobs_created": 0,
+    "male_employment": 0,
+    "female_employment": 0,
+    "revenue_usd": 0,
+    "expenses_usd": 0.1,
+    "assets_usd": 4.39,
+    "followers_count": 643,
+    "products_sold": 3,
+    "num_startups": 1,
+    "website_followers": 0,
+    "instagram_followers": 47,
+    "facebook_followers": 596,
+    "linkedin_followers": 0,
+    "by_program": {
+      "SANAD Incubation Program": {
+        "jobs_created": 0,
+        "revenue_usd": 0,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 643,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2022-05-01",
+    "jobs_created": 22,
+    "male_employment": 2,
+    "female_employment": 20,
+    "revenue_usd": 1877.19,
+    "expenses_usd": 1117.54,
+    "assets_usd": 5.47,
+    "followers_count": 2661,
+    "products_sold": 435,
+    "num_startups": 4,
+    "website_followers": 0,
+    "instagram_followers": 136,
+    "facebook_followers": 2525,
+    "linkedin_followers": 0,
+    "by_program": {
+      "SANAD Incubation Program": {
+        "jobs_created": 22,
+        "revenue_usd": 1877.19,
+        "male_employment": 2,
+        "female_employment": 20,
+        "followers_count": 2661,
+        "num_startups": 4
+      }
+    }
+  },
+  {
+    "month": "2022-06-01",
+    "jobs_created": 68,
+    "male_employment": 26,
+    "female_employment": 65,
+    "revenue_usd": 6405.91,
+    "expenses_usd": 2402.77,
+    "assets_usd": 93.04,
+    "followers_count": 114589,
+    "products_sold": 3098,
+    "num_startups": 40,
+    "website_followers": 1000,
+    "instagram_followers": 59189,
+    "facebook_followers": 54388,
+    "linkedin_followers": 12,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 4,
+        "revenue_usd": 898.5,
+        "male_employment": 4,
+        "female_employment": 0,
+        "followers_count": 0,
+        "num_startups": 1
+      },
+      "SANAD Incubation Program": {
+        "jobs_created": 64,
+        "revenue_usd": 5507.41,
+        "male_employment": 22,
+        "female_employment": 65,
+        "followers_count": 114589,
+        "num_startups": 39
+      }
+    }
+  },
+  {
+    "month": "2022-07-01",
+    "jobs_created": 30,
+    "male_employment": 11,
+    "female_employment": 29,
+    "revenue_usd": 14352.16,
+    "expenses_usd": 10899.98,
+    "assets_usd": 120.38,
+    "followers_count": 103129,
+    "products_sold": 1761,
+    "num_startups": 33,
+    "website_followers": 0,
+    "instagram_followers": 53796,
+    "facebook_followers": 49333,
+    "linkedin_followers": 0,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 4,
+        "revenue_usd": 208.7,
+        "male_employment": 4,
+        "female_employment": 4,
+        "followers_count": 0,
+        "num_startups": 2
+      },
+      "SANAD Incubation Program": {
+        "jobs_created": 26,
+        "revenue_usd": 14143.459999999997,
+        "male_employment": 7,
+        "female_employment": 25,
+        "followers_count": 103129,
+        "num_startups": 31
+      }
+    }
+  },
+  {
+    "month": "2022-08-01",
+    "jobs_created": 102,
+    "male_employment": 55,
+    "female_employment": 99,
+    "revenue_usd": 55430.8,
+    "expenses_usd": 39530.69,
+    "assets_usd": 1731.78,
+    "followers_count": 319791,
+    "products_sold": 6076,
+    "num_startups": 76,
+    "website_followers": 70223,
+    "instagram_followers": 82377,
+    "facebook_followers": 166907,
+    "linkedin_followers": 284,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 68,
+        "revenue_usd": 35233.23,
+        "male_employment": 42,
+        "female_employment": 68,
+        "followers_count": 192634,
+        "num_startups": 39
+      },
+      "SANAD Incubation Program": {
+        "jobs_created": 34,
+        "revenue_usd": 20197.57,
+        "male_employment": 13,
+        "female_employment": 31,
+        "followers_count": 127157,
+        "num_startups": 37
+      }
+    }
+  },
+  {
+    "month": "2022-09-01",
+    "jobs_created": 99,
+    "male_employment": 37,
+    "female_employment": 122,
+    "revenue_usd": 93743.28,
+    "expenses_usd": 35420.56,
+    "assets_usd": 4676.6,
+    "followers_count": 514396,
+    "products_sold": 12034,
+    "num_startups": 73,
+    "website_followers": 234,
+    "instagram_followers": 159043,
+    "facebook_followers": 354721,
+    "linkedin_followers": 398,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 79,
+        "revenue_usd": 70158.16,
+        "male_employment": 33,
+        "female_employment": 102,
+        "followers_count": 346956,
+        "num_startups": 45
+      },
+      "SANAD Incubation Program": {
+        "jobs_created": 20,
+        "revenue_usd": 23585.12,
+        "male_employment": 4,
+        "female_employment": 20,
+        "followers_count": 167440,
+        "num_startups": 28
+      }
+    }
+  },
+  {
+    "month": "2022-10-01",
+    "jobs_created": 62,
+    "male_employment": 41,
+    "female_employment": 30,
+    "revenue_usd": 37067.77,
+    "expenses_usd": 24995.41,
+    "assets_usd": 447.46,
+    "followers_count": 528555,
+    "products_sold": 1720,
+    "num_startups": 45,
+    "website_followers": 100100,
+    "instagram_followers": 91950,
+    "facebook_followers": 335716,
+    "linkedin_followers": 789,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 51,
+        "revenue_usd": 23374.23,
+        "male_employment": 34,
+        "female_employment": 18,
+        "followers_count": 469215,
+        "num_startups": 33
+      },
+      "SANAD Incubation Program": {
+        "jobs_created": 11,
+        "revenue_usd": 13693.54,
+        "male_employment": 7,
+        "female_employment": 12,
+        "followers_count": 59340,
+        "num_startups": 12
+      }
+    }
+  },
+  {
+    "month": "2022-11-01",
+    "jobs_created": 12,
+    "male_employment": 6,
+    "female_employment": 6,
+    "revenue_usd": 22899.3,
+    "expenses_usd": 14769.7,
+    "assets_usd": 5.24,
+    "followers_count": 119996,
+    "products_sold": 1439,
+    "num_startups": 21,
+    "website_followers": 452,
+    "instagram_followers": 41606,
+    "facebook_followers": 77242,
+    "linkedin_followers": 696,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 12,
+        "revenue_usd": 21986.260000000002,
+        "male_employment": 6,
+        "female_employment": 6,
+        "followers_count": 118713,
+        "num_startups": 20
+      },
+      "SANAD Incubation Program": {
+        "jobs_created": 0,
+        "revenue_usd": 913.04,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 1283,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2022-12-01",
+    "jobs_created": 15,
+    "male_employment": 10,
+    "female_employment": 5,
+    "revenue_usd": 20826.7,
+    "expenses_usd": 12025.42,
+    "assets_usd": 1.91,
+    "followers_count": 71918,
+    "products_sold": 862,
+    "num_startups": 19,
+    "website_followers": 818,
+    "instagram_followers": 9712,
+    "facebook_followers": 60745,
+    "linkedin_followers": 643,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 12,
+        "revenue_usd": 20117.88,
+        "male_employment": 10,
+        "female_employment": 4,
+        "followers_count": 70418,
+        "num_startups": 18
+      },
+      "SANAD Incubation Program": {
+        "jobs_created": 3,
+        "revenue_usd": 708.82,
+        "male_employment": 0,
+        "female_employment": 1,
+        "followers_count": 1500,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2023-01-01",
+    "jobs_created": 29,
+    "male_employment": 15,
+    "female_employment": 15,
+    "revenue_usd": 29303.3,
+    "expenses_usd": 20758.43,
+    "assets_usd": 77.08,
+    "followers_count": 309995,
+    "products_sold": 2861,
+    "num_startups": 22,
+    "website_followers": 461,
+    "instagram_followers": 15169,
+    "facebook_followers": 293615,
+    "linkedin_followers": 750,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 26,
+        "revenue_usd": 27777.829999999994,
+        "male_employment": 14,
+        "female_employment": 13,
+        "followers_count": 306013,
+        "num_startups": 20
+      },
+      "Orange Corners Darfur": {
+        "jobs_created": 0,
+        "revenue_usd": 648.55,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 1995,
+        "num_startups": 1
+      },
+      "SANAD Incubation Program": {
+        "jobs_created": 3,
+        "revenue_usd": 876.92,
+        "male_employment": 1,
+        "female_employment": 2,
+        "followers_count": 1987,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2023-02-01",
+    "jobs_created": 2,
+    "male_employment": 0,
+    "female_employment": 2,
+    "revenue_usd": 22620.86,
+    "expenses_usd": 18575.35,
+    "assets_usd": 1.14,
+    "followers_count": 283732,
+    "products_sold": 720,
+    "num_startups": 14,
+    "website_followers": 948,
+    "instagram_followers": 5964,
+    "facebook_followers": 276080,
+    "linkedin_followers": 740,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 2,
+        "revenue_usd": 22620.860000000004,
+        "male_employment": 0,
+        "female_employment": 2,
+        "followers_count": 283732,
+        "num_startups": 14
+      }
+    }
+  },
+  {
+    "month": "2023-03-01",
+    "jobs_created": 2,
+    "male_employment": 1,
+    "female_employment": 1,
+    "revenue_usd": 7552.29,
+    "expenses_usd": 8271.91,
+    "assets_usd": 4411.26,
+    "followers_count": 60434,
+    "products_sold": 173,
+    "num_startups": 11,
+    "website_followers": 696,
+    "instagram_followers": 12198,
+    "facebook_followers": 45902,
+    "linkedin_followers": 1638,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 2,
+        "revenue_usd": 7552.29,
+        "male_employment": 1,
+        "female_employment": 1,
+        "followers_count": 60434,
+        "num_startups": 11
+      }
+    }
+  },
+  {
+    "month": "2023-04-01",
+    "jobs_created": 0,
+    "male_employment": 0,
+    "female_employment": 0,
+    "revenue_usd": 2547.32,
+    "expenses_usd": 1614.45,
+    "assets_usd": 1.73,
+    "followers_count": 20261,
+    "products_sold": 19,
+    "num_startups": 4,
+    "website_followers": 0,
+    "instagram_followers": 10909,
+    "facebook_followers": 8857,
+    "linkedin_followers": 495,
+    "by_program": {
+      "Orange Corners Darfur": {
+        "jobs_created": 0,
+        "revenue_usd": 716.67,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 857,
+        "num_startups": 1
+      },
+      "Orange Corners Khartoum": {
+        "jobs_created": 0,
+        "revenue_usd": 1830.65,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 19404,
+        "num_startups": 3
+      }
+    }
+  },
+  {
+    "month": "2023-05-01",
+    "jobs_created": 0,
+    "male_employment": 0,
+    "female_employment": 0,
+    "revenue_usd": 1697.34,
+    "expenses_usd": 750.0,
+    "assets_usd": 0,
+    "followers_count": 18913,
+    "products_sold": 7,
+    "num_startups": 3,
+    "website_followers": 0,
+    "instagram_followers": 10630,
+    "facebook_followers": 7811,
+    "linkedin_followers": 472,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 0,
+        "revenue_usd": 1697.3400000000001,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 18913,
+        "num_startups": 3
+      }
+    }
+  },
+  {
+    "month": "2023-06-01",
+    "jobs_created": 0,
+    "male_employment": 0,
+    "female_employment": 0,
+    "revenue_usd": 2750.99,
+    "expenses_usd": 1000.83,
+    "assets_usd": 0,
+    "followers_count": 18933,
+    "products_sold": 29,
+    "num_startups": 4,
+    "website_followers": 0,
+    "instagram_followers": 10700,
+    "facebook_followers": 7761,
+    "linkedin_followers": 472,
+    "by_program": {
+      "Orange Corners Alumni (Darfur & Khartoum)": {
+        "jobs_created": 0,
+        "revenue_usd": 583.33,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 300,
+        "num_startups": 1
+      },
+      "Orange Corners Khartoum": {
+        "jobs_created": 0,
+        "revenue_usd": 2167.66,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 18633,
+        "num_startups": 3
+      }
+    }
+  },
+  {
+    "month": "2023-07-01",
+    "jobs_created": 0,
+    "male_employment": 0,
+    "female_employment": 0,
+    "revenue_usd": 2532.66,
+    "expenses_usd": 1333.33,
+    "assets_usd": 0,
+    "followers_count": 18713,
+    "products_sold": 23,
+    "num_startups": 3,
+    "website_followers": 0,
+    "instagram_followers": 10730,
+    "facebook_followers": 7511,
+    "linkedin_followers": 472,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 0,
+        "revenue_usd": 2532.66,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 18713,
+        "num_startups": 3
+      }
+    }
+  },
+  {
+    "month": "2023-08-01",
+    "jobs_created": 6,
+    "male_employment": 3,
+    "female_employment": 3,
+    "revenue_usd": 17827.08,
+    "expenses_usd": 6471.27,
+    "assets_usd": 0.03,
+    "followers_count": 83754,
+    "products_sold": 951,
+    "num_startups": 22,
+    "website_followers": 11,
+    "instagram_followers": 17014,
+    "facebook_followers": 65693,
+    "linkedin_followers": 1036,
+    "by_program": {
+      "Orange Corners Darfur": {
+        "jobs_created": 0,
+        "revenue_usd": 0,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 32,
+        "num_startups": 4
+      },
+      "Orange Corners Khartoum": {
+        "jobs_created": 6,
+        "revenue_usd": 17827.08,
+        "male_employment": 3,
+        "female_employment": 3,
+        "followers_count": 83722,
+        "num_startups": 18
+      }
+    }
+  },
+  {
+    "month": "2023-09-01",
+    "jobs_created": 15,
+    "male_employment": 3,
+    "female_employment": 12,
+    "revenue_usd": 22037.9,
+    "expenses_usd": 8244.3,
+    "assets_usd": 1.41,
+    "followers_count": 91453,
+    "products_sold": 1093,
+    "num_startups": 23,
+    "website_followers": 13,
+    "instagram_followers": 17352,
+    "facebook_followers": 72964,
+    "linkedin_followers": 1124,
+    "by_program": {
+      "Orange Corners Darfur": {
+        "jobs_created": 0,
+        "revenue_usd": 0,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 3816,
+        "num_startups": 7
+      },
+      "Orange Corners Khartoum": {
+        "jobs_created": 15,
+        "revenue_usd": 22037.9,
+        "male_employment": 3,
+        "female_employment": 12,
+        "followers_count": 87637,
+        "num_startups": 16
+      }
+    }
+  },
+  {
+    "month": "2023-10-01",
+    "jobs_created": 15,
+    "male_employment": 4,
+    "female_employment": 11,
+    "revenue_usd": 7913.56,
+    "expenses_usd": 4660.77,
+    "assets_usd": 0,
+    "followers_count": 48745,
+    "products_sold": 281,
+    "num_startups": 19,
+    "website_followers": 283,
+    "instagram_followers": 12240,
+    "facebook_followers": 34432,
+    "linkedin_followers": 1790,
+    "by_program": {
+      "Orange Corners Darfur": {
+        "jobs_created": 0,
+        "revenue_usd": 1666.68,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 3073,
+        "num_startups": 5
+      },
+      "Orange Corners Khartoum": {
+        "jobs_created": 15,
+        "revenue_usd": 6246.88,
+        "male_employment": 4,
+        "female_employment": 11,
+        "followers_count": 45672,
+        "num_startups": 14
+      }
+    }
+  },
+  {
+    "month": "2023-11-01",
+    "jobs_created": 9,
+    "male_employment": 3,
+    "female_employment": 6,
+    "revenue_usd": 4229.8,
+    "expenses_usd": 3097.83,
+    "assets_usd": 0,
+    "followers_count": 59010,
+    "products_sold": 221,
+    "num_startups": 16,
+    "website_followers": 183,
+    "instagram_followers": 13327,
+    "facebook_followers": 44047,
+    "linkedin_followers": 1453,
+    "by_program": {
+      "Orange Corners Darfur": {
+        "jobs_created": 1,
+        "revenue_usd": 333.33,
+        "male_employment": 1,
+        "female_employment": 0,
+        "followers_count": 1964,
+        "num_startups": 5
+      },
+      "Orange Corners Khartoum": {
+        "jobs_created": 8,
+        "revenue_usd": 3896.47,
+        "male_employment": 2,
+        "female_employment": 6,
+        "followers_count": 57046,
+        "num_startups": 11
+      }
+    }
+  },
+  {
+    "month": "2023-12-01",
+    "jobs_created": 7,
+    "male_employment": 2,
+    "female_employment": 5,
+    "revenue_usd": 4889.48,
+    "expenses_usd": 3347.68,
+    "assets_usd": 2.5,
+    "followers_count": 75172,
+    "products_sold": 642,
+    "num_startups": 14,
+    "website_followers": 96,
+    "instagram_followers": 15315,
+    "facebook_followers": 58460,
+    "linkedin_followers": 1301,
+    "by_program": {
+      "Orange Corners Darfur": {
+        "jobs_created": 1,
+        "revenue_usd": 1871.88,
+        "male_employment": 1,
+        "female_employment": 0,
+        "followers_count": 1155,
+        "num_startups": 4
+      },
+      "Orange Corners Khartoum": {
+        "jobs_created": 6,
+        "revenue_usd": 3017.6,
+        "male_employment": 1,
+        "female_employment": 5,
+        "followers_count": 74017,
+        "num_startups": 10
+      }
+    }
+  },
+  {
+    "month": "2024-01-01",
+    "jobs_created": 2,
+    "male_employment": 1,
+    "female_employment": 1,
+    "revenue_usd": 316.73,
+    "expenses_usd": 251.95,
+    "assets_usd": 0,
+    "followers_count": 60788,
+    "products_sold": 49,
+    "num_startups": 5,
+    "website_followers": 2567,
+    "instagram_followers": 14819,
+    "facebook_followers": 42084,
+    "linkedin_followers": 1318,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 2,
+        "revenue_usd": 316.29,
+        "male_employment": 1,
+        "female_employment": 1,
+        "followers_count": 24739,
+        "num_startups": 4
+      },
+      "OCIF Candidate (Post OC Program)": {
+        "jobs_created": 0,
+        "revenue_usd": 0.44,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 36049,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2024-02-01",
+    "jobs_created": 0,
+    "male_employment": 0,
+    "female_employment": 0,
+    "revenue_usd": 836.97,
+    "expenses_usd": 0.97,
+    "assets_usd": 0,
+    "followers_count": 63652,
+    "products_sold": 222,
+    "num_startups": 5,
+    "website_followers": 234,
+    "instagram_followers": 14894,
+    "facebook_followers": 47811,
+    "linkedin_followers": 713,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 0,
+        "revenue_usd": 836.53,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 25410,
+        "num_startups": 3
+      },
+      "OCIF Candidate (Post OC Program)": {
+        "jobs_created": 0,
+        "revenue_usd": 0.31,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 36049,
+        "num_startups": 1
+      },
+      "Orange Corners Alumni (Darfur & Khartoum)": {
+        "jobs_created": 0,
+        "revenue_usd": 0.13,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 2193,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2024-03-01",
+    "jobs_created": 3,
+    "male_employment": 1,
+    "female_employment": 2,
+    "revenue_usd": 1.74,
+    "expenses_usd": 0.77,
+    "assets_usd": 0,
+    "followers_count": 56414,
+    "products_sold": 163,
+    "num_startups": 4,
+    "website_followers": 0,
+    "instagram_followers": 15619,
+    "facebook_followers": 40635,
+    "linkedin_followers": 160,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 3,
+        "revenue_usd": 1.5,
+        "male_employment": 1,
+        "female_employment": 2,
+        "followers_count": 20365,
+        "num_startups": 3
+      },
+      "OCIF Candidate (Post OC Program)": {
+        "jobs_created": 0,
+        "revenue_usd": 0.24,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 36049,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2024-04-01",
+    "jobs_created": 0,
+    "male_employment": 0,
+    "female_employment": 0,
+    "revenue_usd": 6354.62,
+    "expenses_usd": 3846.21,
+    "assets_usd": 0,
+    "followers_count": 88161,
+    "products_sold": 21,
+    "num_startups": 5,
+    "website_followers": 0,
+    "instagram_followers": 18819,
+    "facebook_followers": 69081,
+    "linkedin_followers": 261,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 0,
+        "revenue_usd": 6354.620000000001,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 16063,
+        "num_startups": 3
+      },
+      "OCIF Candidate (Post OC Program)": {
+        "jobs_created": 0,
+        "revenue_usd": 0,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 72098,
+        "num_startups": 2
+      }
+    }
+  },
+  {
+    "month": "2024-05-01",
+    "jobs_created": 4,
+    "male_employment": 1,
+    "female_employment": 3,
+    "revenue_usd": 4014.02,
+    "expenses_usd": 1672.89,
+    "assets_usd": 0,
+    "followers_count": 39845,
+    "products_sold": 54,
+    "num_startups": 5,
+    "website_followers": 0,
+    "instagram_followers": 3711,
+    "facebook_followers": 35817,
+    "linkedin_followers": 317,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 1,
+        "revenue_usd": 4013.55,
+        "male_employment": 0,
+        "female_employment": 1,
+        "followers_count": 2090,
+        "num_startups": 3
+      },
+      "OCIF Candidate (Post OC Program)": {
+        "jobs_created": 0,
+        "revenue_usd": 0,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 36049,
+        "num_startups": 1
+      },
+      "Orange Corners Alumni (Darfur & Khartoum)": {
+        "jobs_created": 3,
+        "revenue_usd": 0.47,
+        "male_employment": 1,
+        "female_employment": 2,
+        "followers_count": 1706,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2024-06-01",
+    "jobs_created": 5,
+    "male_employment": 3,
+    "female_employment": 1,
+    "revenue_usd": 10368.57,
+    "expenses_usd": 6622.2,
+    "assets_usd": 0,
+    "followers_count": 71398,
+    "products_sold": 165,
+    "num_startups": 6,
+    "website_followers": 0,
+    "instagram_followers": 20051,
+    "facebook_followers": 51167,
+    "linkedin_followers": 180,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 3,
+        "revenue_usd": 10368.350000000002,
+        "male_employment": 2,
+        "female_employment": 1,
+        "followers_count": 35349,
+        "num_startups": 5
+      },
+      "OCIF Candidate (Post OC Program)": {
+        "jobs_created": 2,
+        "revenue_usd": 0.22,
+        "male_employment": 1,
+        "female_employment": 0,
+        "followers_count": 36049,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2024-07-01",
+    "jobs_created": 4,
+    "male_employment": 5,
+    "female_employment": 1,
+    "revenue_usd": 6368.03,
+    "expenses_usd": 3098.36,
+    "assets_usd": 0,
+    "followers_count": 71800,
+    "products_sold": 169,
+    "num_startups": 6,
+    "website_followers": 0,
+    "instagram_followers": 19251,
+    "facebook_followers": 52300,
+    "linkedin_followers": 249,
+    "by_program": {
+      "Orange Corners Darfur": {
+        "jobs_created": 3,
+        "revenue_usd": 13.38,
+        "male_employment": 4,
+        "female_employment": 1,
+        "followers_count": 4649,
+        "num_startups": 1
+      },
+      "Orange Corners Khartoum": {
+        "jobs_created": 1,
+        "revenue_usd": 6354.650000000001,
+        "male_employment": 1,
+        "female_employment": 0,
+        "followers_count": 31102,
+        "num_startups": 4
+      },
+      "OCIF Candidate (Post OC Program)": {
+        "jobs_created": 0,
+        "revenue_usd": 0,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 36049,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2024-08-01",
+    "jobs_created": 3,
+    "male_employment": 2,
+    "female_employment": 1,
+    "revenue_usd": 5967.97,
+    "expenses_usd": 3271.8,
+    "assets_usd": 0,
+    "followers_count": 59582,
+    "products_sold": 26,
+    "num_startups": 7,
+    "website_followers": 0,
+    "instagram_followers": 4119,
+    "facebook_followers": 55193,
+    "linkedin_followers": 270,
+    "by_program": {
+      "249Startups Alumni": {
+        "jobs_created": 0,
+        "revenue_usd": 2.51,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 4000,
+        "num_startups": 1
+      },
+      "Orange Corners Khartoum": {
+        "jobs_created": 1,
+        "revenue_usd": 5965.360000000001,
+        "male_employment": 0,
+        "female_employment": 1,
+        "followers_count": 17233,
+        "num_startups": 4
+      },
+      "Orange Corners Alumni (Darfur & Khartoum)": {
+        "jobs_created": 2,
+        "revenue_usd": 0,
+        "male_employment": 2,
+        "female_employment": 0,
+        "followers_count": 2300,
+        "num_startups": 1
+      },
+      "OCIF Candidate (Post OC Program)": {
+        "jobs_created": 0,
+        "revenue_usd": 0.1,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 36049,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2024-09-01",
+    "jobs_created": 22,
+    "male_employment": 16,
+    "female_employment": 1,
+    "revenue_usd": 127.01,
+    "expenses_usd": 75.65,
+    "assets_usd": 24.97,
+    "followers_count": 105893,
+    "products_sold": 86,
+    "num_startups": 34,
+    "website_followers": 0,
+    "instagram_followers": 16657,
+    "facebook_followers": 87200,
+    "linkedin_followers": 2036,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 22,
+        "revenue_usd": 127.01,
+        "male_employment": 16,
+        "female_employment": 1,
+        "followers_count": 105893,
+        "num_startups": 34
+      }
+    }
+  },
+  {
+    "month": "2024-10-01",
+    "jobs_created": 5,
+    "male_employment": 3,
+    "female_employment": 2,
+    "revenue_usd": 223.43,
+    "expenses_usd": 99.98,
+    "assets_usd": 2.34,
+    "followers_count": 36661,
+    "products_sold": 130,
+    "num_startups": 38,
+    "website_followers": 0,
+    "instagram_followers": 588,
+    "facebook_followers": 34021,
+    "linkedin_followers": 2052,
+    "by_program": {
+      "Orange Corners Alumni (Darfur & Khartoum)": {
+        "jobs_created": 0,
+        "revenue_usd": 0,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 5500,
+        "num_startups": 1
+      },
+      "Orange Corners Khartoum": {
+        "jobs_created": 5,
+        "revenue_usd": 223.42999999999995,
+        "male_employment": 3,
+        "female_employment": 2,
+        "followers_count": 31161,
+        "num_startups": 37
+      }
+    }
+  },
+  {
+    "month": "2024-11-01",
+    "jobs_created": 18,
+    "male_employment": 13,
+    "female_employment": 5,
+    "revenue_usd": 563.85,
+    "expenses_usd": 1360.34,
+    "assets_usd": 432.97,
+    "followers_count": 37824,
+    "products_sold": 283,
+    "num_startups": 35,
+    "website_followers": 0,
+    "instagram_followers": 857,
+    "facebook_followers": 34786,
+    "linkedin_followers": 2181,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 18,
+        "revenue_usd": 563.85,
+        "male_employment": 13,
+        "female_employment": 5,
+        "followers_count": 37824,
+        "num_startups": 35
+      }
+    }
+  },
+  {
+    "month": "2024-12-01",
+    "jobs_created": 17,
+    "male_employment": 11,
+    "female_employment": 5,
+    "revenue_usd": 486.67,
+    "expenses_usd": 2562.4,
+    "assets_usd": 427.11,
+    "followers_count": 69044,
+    "products_sold": 146,
+    "num_startups": 36,
+    "website_followers": 0,
+    "instagram_followers": 1057,
+    "facebook_followers": 65563,
+    "linkedin_followers": 2424,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 17,
+        "revenue_usd": 486.67,
+        "male_employment": 11,
+        "female_employment": 5,
+        "followers_count": 69044,
+        "num_startups": 35
+      },
+      "Orange Corners Sudan": {
+        "jobs_created": 0,
+        "revenue_usd": 0,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 0,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2025-01-01",
+    "jobs_created": 11,
+    "male_employment": 4,
+    "female_employment": 4,
+    "revenue_usd": 221.54,
+    "expenses_usd": 603.89,
+    "assets_usd": 0.51,
+    "followers_count": 52337,
+    "products_sold": 560,
+    "num_startups": 26,
+    "website_followers": 0,
+    "instagram_followers": 1363,
+    "facebook_followers": 48623,
+    "linkedin_followers": 2351,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 8,
+        "revenue_usd": 221.54,
+        "male_employment": 4,
+        "female_employment": 1,
+        "followers_count": 51325,
+        "num_startups": 24
+      },
+      "Orange Corners Alumni (Darfur & Khartoum)": {
+        "jobs_created": 0,
+        "revenue_usd": 0,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 1006,
+        "num_startups": 1
+      },
+      "Orange Corners Sudan": {
+        "jobs_created": 3,
+        "revenue_usd": 0,
+        "male_employment": 0,
+        "female_employment": 3,
+        "followers_count": 6,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2025-02-01",
+    "jobs_created": 7,
+    "male_employment": 4,
+    "female_employment": 2,
+    "revenue_usd": 25199.93,
+    "expenses_usd": 19657.9,
+    "assets_usd": 241.39,
+    "followers_count": 107089,
+    "products_sold": 288,
+    "num_startups": 27,
+    "website_followers": 22,
+    "instagram_followers": 2343,
+    "facebook_followers": 102157,
+    "linkedin_followers": 2567,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 6,
+        "revenue_usd": 25199.93,
+        "male_employment": 4,
+        "female_employment": 1,
+        "followers_count": 106036,
+        "num_startups": 26
+      },
+      "Orange Corners Alumni (Darfur & Khartoum)": {
+        "jobs_created": 1,
+        "revenue_usd": 0,
+        "male_employment": 0,
+        "female_employment": 1,
+        "followers_count": 1053,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2025-03-01",
+    "jobs_created": 11,
+    "male_employment": 6,
+    "female_employment": 4,
+    "revenue_usd": 28935.68,
+    "expenses_usd": 27349.15,
+    "assets_usd": 6658.48,
+    "followers_count": 111272,
+    "products_sold": 242,
+    "num_startups": 28,
+    "website_followers": 0,
+    "instagram_followers": 1780,
+    "facebook_followers": 106374,
+    "linkedin_followers": 3118,
+    "by_program": {
+      "SANAD Khartoum": {
+        "jobs_created": 2,
+        "revenue_usd": 0.58,
+        "male_employment": 1,
+        "female_employment": 1,
+        "followers_count": 0,
+        "num_startups": 1
+      },
+      "Orange Corners Khartoum": {
+        "jobs_created": 7,
+        "revenue_usd": 28935.100000000006,
+        "male_employment": 4,
+        "female_employment": 2,
+        "followers_count": 110129,
+        "num_startups": 26
+      },
+      "Orange Corners Alumni (Darfur & Khartoum)": {
+        "jobs_created": 2,
+        "revenue_usd": 0,
+        "male_employment": 1,
+        "female_employment": 1,
+        "followers_count": 1143,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2025-04-01",
+    "jobs_created": 6,
+    "male_employment": 3,
+    "female_employment": 3,
+    "revenue_usd": 24148.91,
+    "expenses_usd": 26180.27,
+    "assets_usd": 16.36,
+    "followers_count": 111910,
+    "products_sold": 62,
+    "num_startups": 25,
+    "website_followers": 0,
+    "instagram_followers": 2296,
+    "facebook_followers": 106501,
+    "linkedin_followers": 3113,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 6,
+        "revenue_usd": 24148.910000000003,
+        "male_employment": 3,
+        "female_employment": 3,
+        "followers_count": 110720,
+        "num_startups": 24
+      },
+      "Orange Corners Alumni (Darfur & Khartoum)": {
+        "jobs_created": 0,
+        "revenue_usd": 0,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 1190,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2025-05-01",
+    "jobs_created": 9,
+    "male_employment": 7,
+    "female_employment": 3,
+    "revenue_usd": 1588256.14,
+    "expenses_usd": 1054559.67,
+    "assets_usd": 5.9,
+    "followers_count": 112284,
+    "products_sold": 139,
+    "num_startups": 24,
+    "website_followers": 6,
+    "instagram_followers": 587,
+    "facebook_followers": 110822,
+    "linkedin_followers": 869,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 9,
+        "revenue_usd": 1588256.14,
+        "male_employment": 7,
+        "female_employment": 3,
+        "followers_count": 112284,
+        "num_startups": 24
+      }
+    }
+  },
+  {
+    "month": "2025-06-01",
+    "jobs_created": 11,
+    "male_employment": 12,
+    "female_employment": 6,
+    "revenue_usd": 570426.12,
+    "expenses_usd": 531640.2,
+    "assets_usd": 3032.2,
+    "followers_count": 30548,
+    "products_sold": 72,
+    "num_startups": 21,
+    "website_followers": 0,
+    "instagram_followers": 584,
+    "facebook_followers": 27059,
+    "linkedin_followers": 2905,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 11,
+        "revenue_usd": 570426.12,
+        "male_employment": 12,
+        "female_employment": 6,
+        "followers_count": 28608,
+        "num_startups": 20
+      },
+      "Orange Corners Darfur": {
+        "jobs_created": 0,
+        "revenue_usd": 0,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 1940,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2025-07-01",
+    "jobs_created": 0,
+    "male_employment": 0,
+    "female_employment": 0,
+    "revenue_usd": 16377.7,
+    "expenses_usd": 13763.73,
+    "assets_usd": 70.05,
+    "followers_count": 72820,
+    "products_sold": 350,
+    "num_startups": 9,
+    "website_followers": 320,
+    "instagram_followers": 860,
+    "facebook_followers": 69904,
+    "linkedin_followers": 1736,
+    "by_program": {
+      "Orange Corners Khartoum": {
+        "jobs_created": 0,
+        "revenue_usd": 8391.02,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 70094,
+        "num_startups": 7
+      },
+      "OCIF Candidate (Post-Incubation Program)": {
+        "jobs_created": 0,
+        "revenue_usd": 1331.11,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 2719,
+        "num_startups": 1
+      },
+      "Orange Corners Sudan": {
+        "jobs_created": 0,
+        "revenue_usd": 6655.57,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 7,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2025-08-01",
+    "jobs_created": 2,
+    "male_employment": 2,
+    "female_employment": 0,
+    "revenue_usd": 85115.76,
+    "expenses_usd": 84260.24,
+    "assets_usd": 8.32,
+    "followers_count": 47645,
+    "products_sold": 11336,
+    "num_startups": 30,
+    "website_followers": 0,
+    "instagram_followers": 63,
+    "facebook_followers": 47487,
+    "linkedin_followers": 95,
+    "by_program": {
+      "Orange Corners Sudan": {
+        "jobs_created": 2,
+        "revenue_usd": 85115.76,
+        "male_employment": 2,
+        "female_employment": 0,
+        "followers_count": 47645,
+        "num_startups": 30
+      }
+    }
+  },
+  {
+    "month": "2025-09-01",
+    "jobs_created": 26,
+    "male_employment": 19,
+    "female_employment": 14,
+    "revenue_usd": 46189.09,
+    "expenses_usd": 30725.47,
+    "assets_usd": 5328.13,
+    "followers_count": 44742,
+    "products_sold": 10589,
+    "num_startups": 39,
+    "website_followers": 0,
+    "instagram_followers": 675,
+    "facebook_followers": 42724,
+    "linkedin_followers": 1343,
+    "by_program": {
+      "Orange Corners Darfur": {
+        "jobs_created": 0,
+        "revenue_usd": 0,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 0,
+        "num_startups": 1
+      },
+      "Orange Corners Sudan": {
+        "jobs_created": 26,
+        "revenue_usd": 46189.090000000004,
+        "male_employment": 19,
+        "female_employment": 14,
+        "followers_count": 44742,
+        "num_startups": 38
+      }
+    }
+  },
+  {
+    "month": "2025-10-01",
+    "jobs_created": 6,
+    "male_employment": 2,
+    "female_employment": 5,
+    "revenue_usd": 84621.64,
+    "expenses_usd": 65924.44,
+    "assets_usd": 5.55,
+    "followers_count": 72221,
+    "products_sold": 19914,
+    "num_startups": 40,
+    "website_followers": 0,
+    "instagram_followers": 2763,
+    "facebook_followers": 67110,
+    "linkedin_followers": 2348,
+    "by_program": {
+      "Orange Corners Sudan": {
+        "jobs_created": 6,
+        "revenue_usd": 79796.34999999999,
+        "male_employment": 2,
+        "female_employment": 5,
+        "followers_count": 62467,
+        "num_startups": 37
+      },
+      "OCIF Candidate (Post-Incubation Program)": {
+        "jobs_created": 0,
+        "revenue_usd": 4825.29,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 9754,
+        "num_startups": 3
+      }
+    }
+  },
+  {
+    "month": "2025-11-01",
+    "jobs_created": 5,
+    "male_employment": 1,
+    "female_employment": 2,
+    "revenue_usd": 39305.99,
+    "expenses_usd": 53801.54,
+    "assets_usd": 3611.14,
+    "followers_count": 73788,
+    "products_sold": 12311,
+    "num_startups": 32,
+    "website_followers": 25,
+    "instagram_followers": 10593,
+    "facebook_followers": 60870,
+    "linkedin_followers": 2300,
+    "by_program": {
+      "Orange Corners Sudan": {
+        "jobs_created": 5,
+        "revenue_usd": 38507.32000000001,
+        "male_employment": 1,
+        "female_employment": 2,
+        "followers_count": 73788,
+        "num_startups": 31
+      },
+      "OCIF Candidate (Post-Incubation Program)": {
+        "jobs_created": 0,
+        "revenue_usd": 798.67,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 0,
+        "num_startups": 1
+      }
+    }
+  },
+  {
+    "month": "2025-12-01",
+    "jobs_created": 14,
+    "male_employment": 12,
+    "female_employment": 2,
+    "revenue_usd": 76540.92,
+    "expenses_usd": 57121.32,
+    "assets_usd": 48259.89,
+    "followers_count": 92745,
+    "products_sold": 17569,
+    "num_startups": 30,
+    "website_followers": 25,
+    "instagram_followers": 3055,
+    "facebook_followers": 87660,
+    "linkedin_followers": 2005,
+    "by_program": {
+      "Orange Corners Sudan": {
+        "jobs_created": 3,
+        "revenue_usd": 73211.46999999999,
+        "male_employment": 2,
+        "female_employment": 1,
+        "followers_count": 92515,
+        "num_startups": 28
+      },
+      "OCIF Candidate (Post-Incubation Program)": {
+        "jobs_created": 11,
+        "revenue_usd": 3329.45,
+        "male_employment": 10,
+        "female_employment": 1,
+        "followers_count": 230,
+        "num_startups": 2
+      }
+    }
+  },
+  {
+    "month": "2026-01-01",
+    "jobs_created": 2,
+    "male_employment": 1,
+    "female_employment": 1,
+    "revenue_usd": 139051.28,
+    "expenses_usd": 31549.13,
+    "assets_usd": 5462.71,
+    "followers_count": 9038523,
+    "products_sold": 8308,
+    "num_startups": 20,
+    "website_followers": 1,
+    "instagram_followers": 0,
+    "facebook_followers": 9038512,
+    "linkedin_followers": 10,
+    "by_program": {
+      "Orange Corners Sudan": {
+        "jobs_created": 2,
+        "revenue_usd": 139051.28,
+        "male_employment": 1,
+        "female_employment": 1,
+        "followers_count": 9038523,
+        "num_startups": 20
+      }
+    }
+  },
+  {
+    "month": "2026-02-01",
+    "jobs_created": 0,
+    "male_employment": 0,
+    "female_employment": 0,
+    "revenue_usd": 1782.36,
+    "expenses_usd": 451.42,
+    "assets_usd": 0.13,
+    "followers_count": 7100,
+    "products_sold": 15,
+    "num_startups": 4,
+    "website_followers": 0,
+    "instagram_followers": 0,
+    "facebook_followers": 7100,
+    "linkedin_followers": 0,
+    "by_program": {
+      "Orange Corners Sudan": {
+        "jobs_created": 0,
+        "revenue_usd": 1782.3600000000001,
+        "male_employment": 0,
+        "female_employment": 0,
+        "followers_count": 7100,
+        "num_startups": 4
+      }
+    }
+  }
+]
